@@ -164,6 +164,6 @@ The dashboard describes patterns. It doesn't claim any cause and effect between 
 
 - **Bartosz Ponieważ**: caffeine module, visual design and CSS
 - **Emilia Olszewska**: [@olszewska-emilia](https://github.com/olszewska-emilia)
-- **Kacper Piotrowski** [@KacperPiotrowski3](httpsL//github.com/KacperPiotrowski3)
+- **Kacper Piotrowski** [@KacperPiotrowski3](https://github.com/KacperPiotrowski3)
 
 Built for the *Data Visualization Techniques* course (winter semester 2025/26) on the project theme **"Me"**, using our own everyday habits as the data.
