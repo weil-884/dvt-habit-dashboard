@@ -51,19 +51,19 @@ A shared **person filter** in the sidebar and a separate **calendar date-range p
 
 ![Analysis tabs and calendar date selection](screenshots/image-2.png)
 
-#### ☕ Caffeine
+#### Caffeine
 Average daily drink volume, a time-of-day density plot, total and average caffeine, and the dominant drink for each part of the day.
 
 ![Caffeine intake for a single person, split by drink variant](screenshots/image-9.png)
 
 ![Time-of-day distribution of caffeine for a single person, by drink variant](screenshots/image-11.png)
 
-#### 😴 Sleep
+#### Sleep
 Hours of sleep per day, histograms of bedtime and wake-up time, and a radar chart of average sleep by weekday. When you pick a single day, the radar chart becomes a table comparing that night with the monthly average.
 
 ![Daily sleep duration](screenshots/image-13.png)
 
-#### 📱 Screen time and notifications
+#### Screen time and notifications
 Daily screen-time and notification trends (or the top 15 apps for a single day), word clouds of the most-used and noisiest apps, a screen-time vs. notifications scatter plot with a trend line, a ranking of apps by minutes per notification, and a weekday radar chart.
 
 ![Screen time vs. notifications](screenshots/image-22.png)
