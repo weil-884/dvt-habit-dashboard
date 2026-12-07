@@ -56,7 +56,7 @@ Average daily drink volume, a time-of-day density plot, total and average caffei
 
 ![Caffeine intake for a single person, split by drink variant](screenshots/image-9.png)
 
-![Time-of-day distribution of caffeine by drink variant](screenshots/image-11.png)
+![Time-of-day distribution of caffeine for a single person, by drink variant](screenshots/image-11.png)
 
 #### 😴 Sleep
 Hours of sleep per day, histograms of bedtime and wake-up time, and a radar chart of average sleep by weekday. When you pick a single day, the radar chart becomes a table comparing that night with the monthly average.
